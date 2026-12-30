@@ -1,0 +1,9 @@
+# Keep Unity serialization and media byte-identical on all platforms.
+* -text
+*.wav binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.bytes binary
+Assets/RainGarden/Art/Conservatory.asset binary
+Assets/RainGarden/Art/Terraces.asset binary

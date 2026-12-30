@@ -1,0 +1,6 @@
+雨落之后　/　希尔芙 v6.1
+
+《雨落之后》使用 Sylph_Rain.prefab。演出版本改用紫粉花瓣裙、淡紫透明翼和三瓣花发饰，保留护裙。材质 Silk 的 Silk hue 默认 0，调高可向青绿色过渡。实际舞姿、表情与眼神由 RainGarden 驱动。预制体静止状态的姿势与演出不同。
+Sylph_Rig.prefab 和 Sylph_Original.prefab 保留，原始 Face.asset 与 Hair.asset 未覆盖。编辑器批处理入口 Ningbo.Rain.Editor.SylphPortrait.Bake 从原始绑定网格与 Rig 的关节长度重建演出版本，保留 244 根骨骼与 40 个表情。脸与头发网格的第二个 UV 通道存放造型坐标和花饰标记。若先运行 SylphFinish.Bake 重建服装，请再运行 SylphPortrait.Bake。
+本轮使用 Blender 雕形，导出的 SylphSculpt.bytes 在编辑器中用于重建，详见 work/V6Tools/Sylph。SylphLocks 与 SylphCostumeArt 重建发束、翼面和衣裙。第二个 UV 通道须保留脸部材质区域和发饰标记。
+原始文件为《希尔芙完整.vrm》，原模型制作为疲柚。随模型说明将角色版权标注为《奶块》官方，说明中允许修改、商用和二次配布，禁止单独售卖模型。项目方应核实公开展出时所需的授权。
